@@ -3,8 +3,8 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Diario EM — Your multiple sclerosis diary, 100% on your phone</title>
-<meta name="description" content="Android app for daily life with multiple sclerosis: daily check-in, symptoms, relapses, scales and a PDF report for your neurologist. All local, no account and free.">
+<title>Diario EM: multiple sclerosis symptom and relapse tracker</title>
+<meta name="description" content="Free app to keep track of multiple sclerosis: log relapses, symptoms, medication and scales, plus a PDF report for your neurologist. No account, 100% on-device.">
 <link rel="icon" type="image/png" href="../favicon.png">
 <link rel="stylesheet" href="/fuentes.css">
 <link rel="stylesheet" href="../em.css">
@@ -17,20 +17,61 @@
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Diario EM">
 <meta property="og:locale" content="en_GB">
-<meta property="og:title" content="Diario EM — Your multiple sclerosis diary">
-<meta property="og:description" content="Daily check-in, symptoms, relapses, scales and a PDF report for your neurologist. All local, no account and free.">
+<meta property="og:title" content="Diario EM: multiple sclerosis symptom and relapse tracker">
+<meta property="og:description" content="Free app to track multiple sclerosis: log relapses, symptoms, medication and scales, plus a PDF report for your neurologist. No account, 100% on-device.">
 <meta name="twitter:card" content="summary_large_image">
 
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
-  "@type": "SoftwareApplication",
-  "name": "Diario EM",
-  "applicationCategory": "HealthApplication",
-  "operatingSystem": "Android 8+",
-  "description": "Self-tracking diary for people with multiple sclerosis: daily check-in, symptoms, relapses, scales (PDDS, MFIS-5), sleep, medication, pain map and a PDF report for the appointment. All data is stored only on the device, with no account or server.",
-  "inLanguage": ["es", "en", "fr", "de", "it", "pt"],
-  "offers": { "@type": "Offer", "price": "0", "priceCurrency": "EUR" }
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://cbgrstudios.com/#org",
+      "name": "CBGR Studios",
+      "url": "https://cbgrstudios.com/",
+      "sameAs": ["https://github.com/CBGRStudios", "https://ko-fi.com/cbgrstudios"]
+    },
+    {
+      "@type": "MobileApplication",
+      "@id": "https://diario-em.cbgrstudios.com/#app",
+      "name": "Diario EM",
+      "url": "https://diario-em.cbgrstudios.com/en/",
+      "applicationCategory": "HealthApplication",
+      "operatingSystem": "Android 7+",
+      "softwareVersion": "1.0.0",
+      "datePublished": "2026-12-10",
+      "downloadUrl": "https://github.com/CBGRStudios/diario-em/releases/latest/download/diario-em.apk",
+      "image": "https://diario-em.cbgrstudios.com/og-diario-em.png",
+      "publisher": { "@id": "https://cbgrstudios.com/#org" },
+      "inLanguage": ["es", "en", "fr", "de", "it", "pt"],
+      "offers": { "@type": "Offer", "price": "0", "priceCurrency": "EUR" },
+      "featureList": [
+        "Relapse log with guidance triage",
+        "Symptoms and PDDS and MFIS-5 scales",
+        "PDF report for the neurologist",
+        "Medication, appointments and reminders",
+        "Body pain map",
+        "100% on-device, no account or server"
+      ],
+      "description": "Free app to track and manage multiple sclerosis: relapses, symptoms, PDDS and MFIS-5 scales, medication and a PDF report for the neurologist. 100% on-device, no account."
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        { "@type": "Question", "name": "How much does Diario EM cost?", "acceptedAnswer": { "@type": "Answer", "text": "It's free. Every feature is available from day one. If you find it useful you can buy a coffee on Ko-fi, but it's not required and unlocks nothing." } },
+        { "@type": "Question", "name": "How do I log a relapse?", "acceptedAnswer": { "@type": "Answer", "text": "Open the relapse log and record the start date, symptoms, duration and whether you took corticosteroids. The app keeps the history and a guidance triage that helps tell a possible heat-related pseudo-relapse from a real one. It does not replace your neurologist's assessment." } },
+        { "@type": "Question", "name": "Do I need an account?", "acceptedAnswer": { "@type": "Answer", "text": "No. Diario EM works with no account or sign-up: you can start using it as soon as you install it." } },
+        { "@type": "Question", "name": "Does it work offline?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. The app needs no internet and doesn't even request that permission: everything runs locally, on your own phone." } },
+        { "@type": "Question", "name": "Can I export my data as a PDF for my neurologist?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. It generates a PDF report with the period summary (mood, fatigue, symptoms, relapses, sleep, adherence and your questions) that you can take or send to your appointment." } },
+        { "@type": "Question", "name": "Are my data safe?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. Everything is stored only on your device in a local database; no one, not even us, sees your information. You can back it up, restore it and delete everything whenever you want." } },
+        { "@type": "Question", "name": "What languages is it in?", "acceptedAnswer": { "@type": "Answer", "text": "Six: Spanish, English, French, German, Italian and Portuguese." } },
+        { "@type": "Question", "name": "Which Android version do I need?", "acceptedAnswer": { "@type": "Answer", "text": "Android 7 or later." } },
+        { "@type": "Question", "name": "Is it on Google Play?", "acceptedAnswer": { "@type": "Answer", "text": "For now it's downloaded as an APK from GitHub, and it will be on F-Droid soon. The code is open source and you can see every version on GitHub." } },
+        { "@type": "Question", "name": "Does it replace the doctor?", "acceptedAnswer": { "@type": "Answer", "text": "No. Diario EM is a self-tracking tool; it is not a medical device and does not give diagnoses. Decisions are always made by your MS team." } }
+      ]
+    }
+  ]
 }
 </script>
 <link rel="alternate" hreflang="es" href="https://diario-em.cbgrstudios.com/">
@@ -43,12 +84,12 @@
 </head>
 <body>
 <nav class="idiomas" aria-label="Language">
-  <a href="../index.html" hreflang="es" lang="es"><span aria-hidden="true">🇪🇸</span> ES</a>
-  <a href="../en/index.html" hreflang="en" lang="en" aria-current="true"><span aria-hidden="true">🇬🇧</span> EN</a>
-  <a href="../de/index.html" hreflang="de" lang="de"><span aria-hidden="true">🇩🇪</span> DE</a>
-  <a href="../fr/index.html" hreflang="fr" lang="fr"><span aria-hidden="true">🇫🇷</span> FR</a>
-  <a href="../pt/index.html" hreflang="pt" lang="pt"><span aria-hidden="true">🇵🇹</span> PT</a>
-  <a href="../it/index.html" hreflang="it" lang="it"><span aria-hidden="true">🇮🇹</span> IT</a>
+  <a href="/" hreflang="es" lang="es"><span aria-hidden="true">🇪🇸</span> ES</a>
+  <a href="/en/" hreflang="en" lang="en" aria-current="true"><span aria-hidden="true">🇬🇧</span> EN</a>
+  <a href="/de/" hreflang="de" lang="de"><span aria-hidden="true">🇩🇪</span> DE</a>
+  <a href="/fr/" hreflang="fr" lang="fr"><span aria-hidden="true">🇫🇷</span> FR</a>
+  <a href="/pt/" hreflang="pt" lang="pt"><span aria-hidden="true">🇵🇹</span> PT</a>
+  <a href="/it/" hreflang="it" lang="it"><span aria-hidden="true">🇮🇹</span> IT</a>
 </nav>
 
 <div class="bg-fx"><div class="orb orb-1"></div><div class="orb orb-2"></div></div>
@@ -70,8 +111,8 @@
 
 <section class="hero container">
   <div class="badge"><span class="dot"></span> 100% on your phone · no account</div>
-  <h1>Your day-to-day with<br><span class="grad">multiple sclerosis</span></h1>
-  <p class="sub">A simple diary to record how you are, keep track of symptoms, relapses and treatment, and generate a clear report for your neurologist. Everything stays on your phone.</p>
+  <h1>App to track and manage <span class="grad">multiple sclerosis</span></h1>
+  <p class="sub">Your day-to-day with MS. Diario EM is a free Android app to log relapses, symptoms, fatigue, sleep and medication for multiple sclerosis, and generate a PDF report for your neurologist. It works with no account and no connection: your data stays only on your phone. Available in six languages.</p>
   <div class="cta-row" id="descargar">
     <a class="btn btn-primary" href="https://github.com/CBGRStudios/diario-em/releases/latest/download/diario-em.apk" rel="noopener">Download APK <small>· free</small></a>
     <a class="btn btn-secondary" href="https://github.com/CBGRStudios/diario-em/releases" rel="noopener"><svg viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0 0 16 8c0-4.42-3.58-8-8-8z"/></svg>All versions</a>
@@ -146,9 +187,16 @@
 <section class="faq container" id="faq">
   <h2 class="section reveal">Frequently asked questions</h2>
   <p class="section-sub"></p>
-  <details class="reveal"><summary>How much does it cost?</summary><p>It's free. If you find it useful, you can buy a coffee on Ko-fi to help keep it going, but it's not required and unlocks nothing: every feature is available from day one.</p></details>
-  <details class="reveal"><summary>Are my data safe?</summary><p>Yes. Everything is stored only on your device in a local database; the app doesn't even request internet permission to send your data. You can back it up and restore it yourself, and delete everything whenever you want.</p></details>
-  <details class="reveal"><summary>Does it replace the doctor?</summary><p>No. Diario EM is a self-tracking tool to support your day-to-day and your appointment; it is not a medical device and does not give diagnoses. Decisions are always made by your MS team.</p></details>
+  <details class="reveal"><summary>How much does Diario EM cost?</summary><p>It's free. Every feature is available from day one. If you find it useful you can buy a coffee on Ko-fi, but it's not required and unlocks nothing.</p></details>
+  <details class="reveal"><summary>How do I log a relapse?</summary><p>Open the relapse log and record the start date, symptoms, duration and whether you took corticosteroids. The app keeps the history and a guidance triage that helps tell a possible heat-related pseudo-relapse from a real one. It does not replace your neurologist's assessment.</p></details>
+  <details class="reveal"><summary>Do I need an account?</summary><p>No. Diario EM works with no account or sign-up: you can start using it as soon as you install it.</p></details>
+  <details class="reveal"><summary>Does it work offline?</summary><p>Yes. The app needs no internet and doesn't even request that permission: everything runs locally, on your own phone.</p></details>
+  <details class="reveal"><summary>Can I export my data as a PDF for my neurologist?</summary><p>Yes. It generates a PDF report with the period summary (mood, fatigue, symptoms, relapses, sleep, adherence and your questions) that you can take or send to your appointment.</p></details>
+  <details class="reveal"><summary>Are my data safe?</summary><p>Yes. Everything is stored only on your device in a local database; no one —not even us— sees your information. You can back it up, restore it and delete everything whenever you want.</p></details>
+  <details class="reveal"><summary>What languages is it in?</summary><p>Six: Spanish, English, French, German, Italian and Portuguese.</p></details>
+  <details class="reveal"><summary>Which Android version do I need?</summary><p>Android 7 or later.</p></details>
+  <details class="reveal"><summary>Is it on Google Play?</summary><p>For now it's downloaded as an APK from GitHub, and it will be on F-Droid soon. The code is open source and you can see every version on GitHub.</p></details>
+  <details class="reveal"><summary>Does it replace the doctor?</summary><p>No. Diario EM is a self-tracking tool; it is not a medical device and does not give diagnoses. Decisions are always made by your MS team.</p></details>
 </section>
 
 <section class="aviso"><div class="reveal">Diario EM is not a medical device and does not offer diagnoses. The relapse triage and the scales are indicative and do not replace the assessment of your multiple sclerosis team.</div></section>

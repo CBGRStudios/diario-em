@@ -1,0 +1,15 @@
+# Diario EM
+> App Android gratuita de registro y control de la esclerosis múltiple (EM): brotes, síntomas, escalas PDDS y MFIS-5, medicación, citas e informe PDF para el neurólogo. Datos 100 % locales, sin cuenta ni conexión. Disponible en 6 idiomas. Desarrollada por CBGR Studios. No es un dispositivo médico.
+
+## Páginas
+- [Inicio](https://diario-em.cbgrstudios.com/): qué hace la app, funciones y descarga del APK
+- [Política de privacidad](https://legal.cbgrstudios.com/diario-em/privacidad.html): qué datos trata (ninguno sale del móvil)
+- [Código y versiones](https://github.com/CBGRStudios/diario-em/releases): repositorio público (GPL-3.0) y descargas
+
+## Idiomas
+- Español: https://diario-em.cbgrstudios.com/
+- English: https://diario-em.cbgrstudios.com/en/
+- Français: https://diario-em.cbgrstudios.com/fr/
+- Deutsch: https://diario-em.cbgrstudios.com/de/
+- Italiano: https://diario-em.cbgrstudios.com/it/
+- Português: https://diario-em.cbgrstudios.com/pt/

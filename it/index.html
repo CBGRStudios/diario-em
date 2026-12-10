@@ -3,8 +3,8 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Diario EM — Il tuo diario della sclerosi multipla, 100% sul telefono</title>
-<meta name="description" content="App Android per la vita quotidiana con la sclerosi multipla: check-in giornaliero, sintomi, ricadute, scale e referto PDF per il tuo neurologo. Tutto in locale, senza account e gratis.">
+<title>Diario EM: diario di ricadute e sintomi della SM</title>
+<meta name="description" content="App gratuita per monitorare la sclerosi multipla: registra ricadute, sintomi, farmaci e scale, con referto PDF per il tuo neurologo. Senza account, 100% in locale.">
 <link rel="icon" type="image/png" href="../favicon.png">
 <link rel="stylesheet" href="/fuentes.css">
 <link rel="stylesheet" href="../em.css">
@@ -17,20 +17,61 @@
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Diario EM">
 <meta property="og:locale" content="it_IT">
-<meta property="og:title" content="Diario EM — Il tuo diario della sclerosi multipla">
-<meta property="og:description" content="Check-in giornaliero, sintomi, ricadute, scale e referto PDF per il tuo neurologo. Tutto in locale, senza account e gratis.">
+<meta property="og:title" content="Diario EM: diario di ricadute e sintomi della SM">
+<meta property="og:description" content="App gratuita per monitorare la sclerosi multipla: registra ricadute, sintomi, farmaci e scale, con referto PDF per il tuo neurologo. Senza account, 100% in locale.">
 <meta name="twitter:card" content="summary_large_image">
 
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
-  "@type": "SoftwareApplication",
-  "name": "Diario EM",
-  "applicationCategory": "HealthApplication",
-  "operatingSystem": "Android 8+",
-  "description": "Diario di automonitoraggio per le persone con sclerosi multipla: check-in giornaliero, sintomi, ricadute, scale (PDDS, MFIS-5), sonno, farmaci, mappa del dolore e referto PDF per la visita. Tutti i dati sono salvati solo sul dispositivo, senza account né server.",
-  "inLanguage": ["es", "en", "fr", "de", "it", "pt"],
-  "offers": { "@type": "Offer", "price": "0", "priceCurrency": "EUR" }
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://cbgrstudios.com/#org",
+      "name": "CBGR Studios",
+      "url": "https://cbgrstudios.com/",
+      "sameAs": ["https://github.com/CBGRStudios", "https://ko-fi.com/cbgrstudios"]
+    },
+    {
+      "@type": "MobileApplication",
+      "@id": "https://diario-em.cbgrstudios.com/#app",
+      "name": "Diario EM",
+      "url": "https://diario-em.cbgrstudios.com/it/",
+      "applicationCategory": "HealthApplication",
+      "operatingSystem": "Android 7+",
+      "softwareVersion": "1.0.0",
+      "datePublished": "2026-12-10",
+      "downloadUrl": "https://github.com/CBGRStudios/diario-em/releases/latest/download/diario-em.apk",
+      "image": "https://diario-em.cbgrstudios.com/og-diario-em.png",
+      "publisher": { "@id": "https://cbgrstudios.com/#org" },
+      "inLanguage": ["es", "en", "fr", "de", "it", "pt"],
+      "offers": { "@type": "Offer", "price": "0", "priceCurrency": "EUR" },
+      "featureList": [
+        "Registro delle ricadute con triage orientativo",
+        "Sintomi e scale PDDS e MFIS-5",
+        "Referto PDF per il neurologo",
+        "Farmaci, appuntamenti e promemoria",
+        "Mappa corporea del dolore",
+        "100% in locale, senza account né server"
+      ],
+      "description": "App gratuita per monitorare e gestire la sclerosi multipla: ricadute, sintomi, scale PDDS e MFIS-5, farmaci e referto PDF per il neurologo. 100% in locale, senza account."
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        { "@type": "Question", "name": "Quanto costa Diario EM?", "acceptedAnswer": { "@type": "Answer", "text": "È gratis. Tutte le funzioni sono disponibili dal primo giorno. Se ti è utile puoi offrire un caffè su Ko-fi, ma non è necessario e non sblocca nulla." } },
+        { "@type": "Question", "name": "Come registro una ricaduta?", "acceptedAnswer": { "@type": "Answer", "text": "Apri il registro delle ricadute e annoti la data di inizio, i sintomi, la durata e se hai preso cortisonici. L'app conserva lo storico e un triage orientativo che aiuta a distinguere una possibile pseudo-ricaduta da calore da una ricaduta reale. Non sostituisce la valutazione del tuo neurologo." } },
+        { "@type": "Question", "name": "Serve un account?", "acceptedAnswer": { "@type": "Answer", "text": "No. Diario EM funziona senza account né registrazione: puoi iniziare a usarla appena la installi." } },
+        { "@type": "Question", "name": "Funziona senza connessione a internet?", "acceptedAnswer": { "@type": "Answer", "text": "Sì. L'app non ha bisogno di internet e non chiede nemmeno quel permesso: tutto funziona in locale, sul tuo telefono." } },
+        { "@type": "Question", "name": "Posso esportare i miei dati in PDF per il neurologo?", "acceptedAnswer": { "@type": "Answer", "text": "Sì. Genera un referto PDF con il riepilogo del periodo (umore, fatica, sintomi, ricadute, sonno, aderenza e le tue domande) che puoi portare o inviare alla visita." } },
+        { "@type": "Question", "name": "I miei dati sono al sicuro?", "acceptedAnswer": { "@type": "Answer", "text": "Sì. Tutto è salvato solo sul tuo dispositivo in un database locale; nessuno —nemmeno noi— vede le tue informazioni. Puoi fare un backup, ripristinarlo e cancellare tutto quando vuoi." } },
+        { "@type": "Question", "name": "In quali lingue è disponibile?", "acceptedAnswer": { "@type": "Answer", "text": "In sei: spagnolo, inglese, francese, tedesco, italiano e portoghese." } },
+        { "@type": "Question", "name": "Quale versione di Android serve?", "acceptedAnswer": { "@type": "Answer", "text": "Android 7 o successivo." } },
+        { "@type": "Question", "name": "È su Google Play?", "acceptedAnswer": { "@type": "Answer", "text": "Per ora si scarica come APK da GitHub e presto sarà su F-Droid. Il codice è aperto e puoi vedere tutte le versioni su GitHub." } },
+        { "@type": "Question", "name": "Sostituisce il medico?", "acceptedAnswer": { "@type": "Answer", "text": "No. Diario EM è uno strumento di automonitoraggio; non è un dispositivo medico e non fornisce diagnosi. Le decisioni spettano sempre al tuo team di SM." } }
+      ]
+    }
+  ]
 }
 </script>
 <link rel="alternate" hreflang="es" href="https://diario-em.cbgrstudios.com/">
@@ -43,12 +84,12 @@
 </head>
 <body>
 <nav class="idiomas" aria-label="Lingua">
-  <a href="../index.html" hreflang="es" lang="es"><span aria-hidden="true">🇪🇸</span> ES</a>
-  <a href="../en/index.html" hreflang="en" lang="en"><span aria-hidden="true">🇬🇧</span> EN</a>
-  <a href="../de/index.html" hreflang="de" lang="de"><span aria-hidden="true">🇩🇪</span> DE</a>
-  <a href="../fr/index.html" hreflang="fr" lang="fr"><span aria-hidden="true">🇫🇷</span> FR</a>
-  <a href="../pt/index.html" hreflang="pt" lang="pt"><span aria-hidden="true">🇵🇹</span> PT</a>
-  <a href="../it/index.html" hreflang="it" lang="it" aria-current="true"><span aria-hidden="true">🇮🇹</span> IT</a>
+  <a href="/" hreflang="es" lang="es"><span aria-hidden="true">🇪🇸</span> ES</a>
+  <a href="/en/" hreflang="en" lang="en"><span aria-hidden="true">🇬🇧</span> EN</a>
+  <a href="/de/" hreflang="de" lang="de"><span aria-hidden="true">🇩🇪</span> DE</a>
+  <a href="/fr/" hreflang="fr" lang="fr"><span aria-hidden="true">🇫🇷</span> FR</a>
+  <a href="/pt/" hreflang="pt" lang="pt"><span aria-hidden="true">🇵🇹</span> PT</a>
+  <a href="/it/" hreflang="it" lang="it" aria-current="true"><span aria-hidden="true">🇮🇹</span> IT</a>
 </nav>
 
 <div class="bg-fx"><div class="orb orb-1"></div><div class="orb orb-2"></div></div>
@@ -70,8 +111,8 @@
 
 <section class="hero container">
   <div class="badge"><span class="dot"></span> 100% sul telefono · senza account</div>
-  <h1>La tua quotidianità con la<br><span class="grad">sclerosi multipla</span></h1>
-  <p class="sub">Un diario semplice per annotare come stai, tenere traccia di sintomi, ricadute e terapia, e generare un referto chiaro per il tuo neurologo. Tutto resta sul tuo telefono.</p>
+  <h1>App per monitorare e gestire la <span class="grad">sclerosi multipla</span></h1>
+  <p class="sub">La tua quotidianità con la SM. Diario EM è un'app gratuita per Android per registrare ricadute, sintomi, fatica, sonno e farmaci della sclerosi multipla, e generare un referto PDF per il tuo neurologo. Funziona senza account né connessione: i dati restano solo sul telefono. Disponibile in sei lingue.</p>
   <div class="cta-row" id="descargar">
     <a class="btn btn-primary" href="https://github.com/CBGRStudios/diario-em/releases/latest/download/diario-em.apk" rel="noopener">Scarica l'APK <small>· gratis</small></a>
     <a class="btn btn-secondary" href="https://github.com/CBGRStudios/diario-em/releases" rel="noopener"><svg viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0 0 16 8c0-4.42-3.58-8-8-8z"/></svg>Tutte le versioni</a>
@@ -146,9 +187,16 @@
 <section class="faq container" id="faq">
   <h2 class="section reveal">Domande frequenti</h2>
   <p class="section-sub"></p>
-  <details class="reveal"><summary>Quanto costa?</summary><p>È gratis. Se ti è utile, puoi offrire un caffè su Ko-fi per aiutare a mantenerla, ma non è necessario e non sblocca nulla: tutte le funzioni sono disponibili dal primo giorno.</p></details>
-  <details class="reveal"><summary>I miei dati sono al sicuro?</summary><p>Sì. Tutto è salvato solo sul tuo dispositivo in un database locale; l'app non chiede nemmeno il permesso di internet per inviare i tuoi dati. Puoi fare un backup e ripristinarlo da solo, e cancellare tutto quando vuoi.</p></details>
-  <details class="reveal"><summary>Sostituisce il medico?</summary><p>No. Diario EM è uno strumento di automonitoraggio per accompagnare la tua quotidianità e la tua visita; non è un dispositivo medico e non fornisce diagnosi. Le decisioni spettano sempre al tuo team di SM.</p></details>
+  <details class="reveal"><summary>Quanto costa Diario EM?</summary><p>È gratis. Tutte le funzioni sono disponibili dal primo giorno. Se ti è utile puoi offrire un caffè su Ko-fi, ma non è necessario e non sblocca nulla.</p></details>
+  <details class="reveal"><summary>Come registro una ricaduta?</summary><p>Apri il registro delle ricadute e annoti la data di inizio, i sintomi, la durata e se hai preso cortisonici. L'app conserva lo storico e un triage orientativo che aiuta a distinguere una possibile pseudo-ricaduta da calore da una ricaduta reale. Non sostituisce la valutazione del tuo neurologo.</p></details>
+  <details class="reveal"><summary>Serve un account?</summary><p>No. Diario EM funziona senza account né registrazione: puoi iniziare a usarla appena la installi.</p></details>
+  <details class="reveal"><summary>Funziona senza connessione a internet?</summary><p>Sì. L'app non ha bisogno di internet e non chiede nemmeno quel permesso: tutto funziona in locale, sul tuo telefono.</p></details>
+  <details class="reveal"><summary>Posso esportare i miei dati in PDF per il neurologo?</summary><p>Sì. Genera un referto PDF con il riepilogo del periodo (umore, fatica, sintomi, ricadute, sonno, aderenza e le tue domande) che puoi portare o inviare alla visita.</p></details>
+  <details class="reveal"><summary>I miei dati sono al sicuro?</summary><p>Sì. Tutto è salvato solo sul tuo dispositivo in un database locale; nessuno —nemmeno noi— vede le tue informazioni. Puoi fare un backup, ripristinarlo e cancellare tutto quando vuoi.</p></details>
+  <details class="reveal"><summary>In quali lingue è disponibile?</summary><p>In sei: spagnolo, inglese, francese, tedesco, italiano e portoghese.</p></details>
+  <details class="reveal"><summary>Quale versione di Android serve?</summary><p>Android 7 o successivo.</p></details>
+  <details class="reveal"><summary>È su Google Play?</summary><p>Per ora si scarica come APK da GitHub e presto sarà su F-Droid. Il codice è aperto e puoi vedere tutte le versioni su GitHub.</p></details>
+  <details class="reveal"><summary>Sostituisce il medico?</summary><p>No. Diario EM è uno strumento di automonitoraggio; non è un dispositivo medico e non fornisce diagnosi. Le decisioni spettano sempre al tuo team di SM.</p></details>
 </section>
 
 <section class="aviso"><div class="reveal">Diario EM non è un dispositivo medico e non offre diagnosi. Il triage delle ricadute e le scale sono orientativi e non sostituiscono la valutazione del tuo team di sclerosi multipla.</div></section>

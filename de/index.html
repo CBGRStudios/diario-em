@@ -3,8 +3,8 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Diario EM — Dein Tagebuch für Multiple Sklerose, 100 % auf deinem Handy</title>
-<meta name="description" content="Android-App für den Alltag mit Multipler Sklerose: täglicher Check-in, Symptome, Schübe, Skalen und ein PDF-Bericht für deinen Neurologen. Alles lokal, ohne Konto und kostenlos.">
+<title>Diario EM: MS-Schübe und Symptome erfassen (App)</title>
+<meta name="description" content="Kostenlose App zum Erfassen der Multiplen Sklerose: Schübe, Symptome, Medikamente und Skalen, plus PDF-Bericht für deinen Neurologen. Ohne Konto, 100 % lokal.">
 <link rel="icon" type="image/png" href="../favicon.png">
 <link rel="stylesheet" href="/fuentes.css">
 <link rel="stylesheet" href="../em.css">
@@ -17,20 +17,61 @@
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Diario EM">
 <meta property="og:locale" content="de_DE">
-<meta property="og:title" content="Diario EM — Dein Tagebuch für Multiple Sklerose">
-<meta property="og:description" content="Täglicher Check-in, Symptome, Schübe, Skalen und ein PDF-Bericht für deinen Neurologen. Alles lokal, ohne Konto und kostenlos.">
+<meta property="og:title" content="Diario EM: MS-Schübe und Symptome erfassen (App)">
+<meta property="og:description" content="Kostenlose App zum Erfassen der Multiplen Sklerose: Schübe, Symptome, Medikamente und Skalen, plus PDF-Bericht für deinen Neurologen. Ohne Konto, 100 % lokal.">
 <meta name="twitter:card" content="summary_large_image">
 
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
-  "@type": "SoftwareApplication",
-  "name": "Diario EM",
-  "applicationCategory": "HealthApplication",
-  "operatingSystem": "Android 8+",
-  "description": "Selbstbeobachtungs-Tagebuch für Menschen mit Multipler Sklerose: täglicher Check-in, Symptome, Schübe, Skalen (PDDS, MFIS-5), Schlaf, Medikamente, Schmerzkarte und ein PDF-Bericht für die Sprechstunde. Alle Daten werden nur auf dem Gerät gespeichert, ohne Konto oder Server.",
-  "inLanguage": ["es", "en", "fr", "de", "it", "pt"],
-  "offers": { "@type": "Offer", "price": "0", "priceCurrency": "EUR" }
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://cbgrstudios.com/#org",
+      "name": "CBGR Studios",
+      "url": "https://cbgrstudios.com/",
+      "sameAs": ["https://github.com/CBGRStudios", "https://ko-fi.com/cbgrstudios"]
+    },
+    {
+      "@type": "MobileApplication",
+      "@id": "https://diario-em.cbgrstudios.com/#app",
+      "name": "Diario EM",
+      "url": "https://diario-em.cbgrstudios.com/de/",
+      "applicationCategory": "HealthApplication",
+      "operatingSystem": "Android 7+",
+      "softwareVersion": "1.0.0",
+      "datePublished": "2026-12-10",
+      "downloadUrl": "https://github.com/CBGRStudios/diario-em/releases/latest/download/diario-em.apk",
+      "image": "https://diario-em.cbgrstudios.com/og-diario-em.png",
+      "publisher": { "@id": "https://cbgrstudios.com/#org" },
+      "inLanguage": ["es", "en", "fr", "de", "it", "pt"],
+      "offers": { "@type": "Offer", "price": "0", "priceCurrency": "EUR" },
+      "featureList": [
+        "Schub-Erfassung mit orientierender Triage",
+        "Symptome und Skalen PDDS und MFIS-5",
+        "PDF-Bericht für den Neurologen",
+        "Medikamente, Termine und Erinnerungen",
+        "Körper-Schmerzkarte",
+        "100 % lokal, ohne Konto oder Server"
+      ],
+      "description": "Kostenlose App zum Erfassen und Begleiten der Multiplen Sklerose: Schübe, Symptome, Skalen PDDS und MFIS-5, Medikamente und PDF-Bericht für den Neurologen. 100 % lokal, ohne Konto."
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        { "@type": "Question", "name": "Was kostet Diario EM?", "acceptedAnswer": { "@type": "Answer", "text": "Sie ist kostenlos. Alle Funktionen sind vom ersten Tag an verfügbar. Wenn sie dir hilft, kannst du auf Ko-fi einen Kaffee spendieren, aber nötig ist das nicht und es schaltet nichts frei." } },
+        { "@type": "Question", "name": "Wie erfasse ich einen Schub?", "acceptedAnswer": { "@type": "Answer", "text": "Du öffnest die Schub-Erfassung und notierst das Anfangsdatum, die Symptome, die Dauer und ob du Kortikosteroide genommen hast. Die App speichert den Verlauf und eine orientierende Triage, die hilft, einen möglichen hitzebedingten Pseudoschub von einem echten Schub zu unterscheiden. Sie ersetzt nicht die Beurteilung deines Neurologen." } },
+        { "@type": "Question", "name": "Brauche ich ein Konto?", "acceptedAnswer": { "@type": "Answer", "text": "Nein. Diario EM funktioniert ohne Konto und ohne Registrierung: du kannst sie direkt nach der Installation nutzen." } },
+        { "@type": "Question", "name": "Funktioniert sie offline?", "acceptedAnswer": { "@type": "Answer", "text": "Ja. Die App braucht kein Internet und fragt diese Berechtigung nicht einmal ab: alles läuft lokal, auf deinem eigenen Handy." } },
+        { "@type": "Question", "name": "Kann ich meine Daten als PDF für meinen Neurologen exportieren?", "acceptedAnswer": { "@type": "Answer", "text": "Ja. Sie erstellt einen PDF-Bericht mit der Zusammenfassung des Zeitraums (Stimmung, Fatigue, Symptome, Schübe, Schlaf, Einnahmetreue und deine Fragen), den du in die Sprechstunde mitnehmen oder senden kannst." } },
+        { "@type": "Question", "name": "Sind meine Daten sicher?", "acceptedAnswer": { "@type": "Answer", "text": "Ja. Alles wird nur auf deinem Gerät in einer lokalen Datenbank gespeichert; niemand — auch wir nicht — sieht deine Daten. Du kannst ein Backup machen, es wiederherstellen und alles jederzeit löschen." } },
+        { "@type": "Question", "name": "In welchen Sprachen gibt es sie?", "acceptedAnswer": { "@type": "Answer", "text": "In sechs: Spanisch, Englisch, Französisch, Deutsch, Italienisch und Portugiesisch." } },
+        { "@type": "Question", "name": "Welche Android-Version brauche ich?", "acceptedAnswer": { "@type": "Answer", "text": "Android 7 oder höher." } },
+        { "@type": "Question", "name": "Ist sie bei Google Play?", "acceptedAnswer": { "@type": "Answer", "text": "Vorerst wird sie als APK über GitHub heruntergeladen und bald bei F-Droid verfügbar sein. Der Code ist quelloffen und du kannst alle Versionen auf GitHub einsehen." } },
+        { "@type": "Question", "name": "Ersetzt sie den Arzt?", "acceptedAnswer": { "@type": "Answer", "text": "Nein. Diario EM ist ein Selbstbeobachtungs-Werkzeug; es ist kein Medizinprodukt und stellt keine Diagnosen. Entscheidungen trifft immer dein MS-Team." } }
+      ]
+    }
+  ]
 }
 </script>
 <link rel="alternate" hreflang="es" href="https://diario-em.cbgrstudios.com/">
@@ -43,12 +84,12 @@
 </head>
 <body>
 <nav class="idiomas" aria-label="Sprache">
-  <a href="../index.html" hreflang="es" lang="es"><span aria-hidden="true">🇪🇸</span> ES</a>
-  <a href="../en/index.html" hreflang="en" lang="en"><span aria-hidden="true">🇬🇧</span> EN</a>
-  <a href="../de/index.html" hreflang="de" lang="de" aria-current="true"><span aria-hidden="true">🇩🇪</span> DE</a>
-  <a href="../fr/index.html" hreflang="fr" lang="fr"><span aria-hidden="true">🇫🇷</span> FR</a>
-  <a href="../pt/index.html" hreflang="pt" lang="pt"><span aria-hidden="true">🇵🇹</span> PT</a>
-  <a href="../it/index.html" hreflang="it" lang="it"><span aria-hidden="true">🇮🇹</span> IT</a>
+  <a href="/" hreflang="es" lang="es"><span aria-hidden="true">🇪🇸</span> ES</a>
+  <a href="/en/" hreflang="en" lang="en"><span aria-hidden="true">🇬🇧</span> EN</a>
+  <a href="/de/" hreflang="de" lang="de" aria-current="true"><span aria-hidden="true">🇩🇪</span> DE</a>
+  <a href="/fr/" hreflang="fr" lang="fr"><span aria-hidden="true">🇫🇷</span> FR</a>
+  <a href="/pt/" hreflang="pt" lang="pt"><span aria-hidden="true">🇵🇹</span> PT</a>
+  <a href="/it/" hreflang="it" lang="it"><span aria-hidden="true">🇮🇹</span> IT</a>
 </nav>
 
 <div class="bg-fx"><div class="orb orb-1"></div><div class="orb orb-2"></div></div>
@@ -70,8 +111,8 @@
 
 <section class="hero container">
   <div class="badge"><span class="dot"></span> 100 % auf deinem Handy · ohne Konto</div>
-  <h1>Dein Alltag mit<br><span class="grad">Multipler Sklerose</span></h1>
-  <p class="sub">Ein einfaches Tagebuch, um festzuhalten, wie es dir geht, Symptome, Schübe und die Behandlung zu verfolgen und einen klaren Bericht für deinen Neurologen zu erstellen. Alles bleibt auf deinem Handy.</p>
+  <h1>App zum Erfassen und Verfolgen der <span class="grad">Multiplen Sklerose</span></h1>
+  <p class="sub">Dein Alltag mit MS. Diario EM ist eine kostenlose Android-App, um Schübe, Symptome, Fatigue, Schlaf und Medikamente bei Multipler Sklerose zu erfassen und einen PDF-Bericht für deinen Neurologen zu erstellen. Sie funktioniert ohne Konto und ohne Verbindung: deine Daten bleiben nur auf deinem Handy. In sechs Sprachen verfügbar.</p>
   <div class="cta-row" id="descargar">
     <a class="btn btn-primary" href="https://github.com/CBGRStudios/diario-em/releases/latest/download/diario-em.apk" rel="noopener">APK herunterladen <small>· kostenlos</small></a>
     <a class="btn btn-secondary" href="https://github.com/CBGRStudios/diario-em/releases" rel="noopener"><svg viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0 0 16 8c0-4.42-3.58-8-8-8z"/></svg>Alle Versionen</a>
@@ -146,9 +187,16 @@
 <section class="faq container" id="faq">
   <h2 class="section reveal">Häufige Fragen</h2>
   <p class="section-sub"></p>
-  <details class="reveal"><summary>Was kostet sie?</summary><p>Sie ist kostenlos. Wenn sie dir hilft, kannst du auf Ko-fi einen Kaffee spendieren, um sie zu unterstützen, aber nötig ist das nicht und es schaltet nichts frei: alle Funktionen sind vom ersten Tag an verfügbar.</p></details>
-  <details class="reveal"><summary>Sind meine Daten sicher?</summary><p>Ja. Alles wird nur auf deinem Gerät in einer lokalen Datenbank gespeichert; die App fragt nicht einmal nach der Internet-Berechtigung, um deine Daten zu senden. Du kannst ein Backup machen und selbst wiederherstellen und alles jederzeit löschen.</p></details>
-  <details class="reveal"><summary>Ersetzt sie den Arzt?</summary><p>Nein. Diario EM ist ein Selbstbeobachtungs-Werkzeug, das deinen Alltag und deine Sprechstunde begleitet; es ist kein Medizinprodukt und stellt keine Diagnosen. Entscheidungen trifft immer dein MS-Team.</p></details>
+  <details class="reveal"><summary>Was kostet Diario EM?</summary><p>Sie ist kostenlos. Alle Funktionen sind vom ersten Tag an verfügbar. Wenn sie dir hilft, kannst du auf Ko-fi einen Kaffee spendieren, aber nötig ist das nicht und es schaltet nichts frei.</p></details>
+  <details class="reveal"><summary>Wie erfasse ich einen Schub?</summary><p>Du öffnest die Schub-Erfassung und notierst das Anfangsdatum, die Symptome, die Dauer und ob du Kortikosteroide genommen hast. Die App speichert den Verlauf und eine orientierende Triage, die hilft, einen möglichen hitzebedingten Pseudoschub von einem echten Schub zu unterscheiden. Sie ersetzt nicht die Beurteilung deines Neurologen.</p></details>
+  <details class="reveal"><summary>Brauche ich ein Konto?</summary><p>Nein. Diario EM funktioniert ohne Konto und ohne Registrierung: du kannst sie direkt nach der Installation nutzen.</p></details>
+  <details class="reveal"><summary>Funktioniert sie offline?</summary><p>Ja. Die App braucht kein Internet und fragt diese Berechtigung nicht einmal ab: alles läuft lokal, auf deinem eigenen Handy.</p></details>
+  <details class="reveal"><summary>Kann ich meine Daten als PDF für meinen Neurologen exportieren?</summary><p>Ja. Sie erstellt einen PDF-Bericht mit der Zusammenfassung des Zeitraums (Stimmung, Fatigue, Symptome, Schübe, Schlaf, Einnahmetreue und deine Fragen), den du in die Sprechstunde mitnehmen oder senden kannst.</p></details>
+  <details class="reveal"><summary>Sind meine Daten sicher?</summary><p>Ja. Alles wird nur auf deinem Gerät in einer lokalen Datenbank gespeichert; niemand — auch wir nicht — sieht deine Daten. Du kannst ein Backup machen, es wiederherstellen und alles jederzeit löschen.</p></details>
+  <details class="reveal"><summary>In welchen Sprachen gibt es sie?</summary><p>In sechs: Spanisch, Englisch, Französisch, Deutsch, Italienisch und Portugiesisch.</p></details>
+  <details class="reveal"><summary>Welche Android-Version brauche ich?</summary><p>Android 7 oder höher.</p></details>
+  <details class="reveal"><summary>Ist sie bei Google Play?</summary><p>Vorerst wird sie als APK über GitHub heruntergeladen und bald bei F-Droid verfügbar sein. Der Code ist quelloffen und du kannst alle Versionen auf GitHub einsehen.</p></details>
+  <details class="reveal"><summary>Ersetzt sie den Arzt?</summary><p>Nein. Diario EM ist ein Selbstbeobachtungs-Werkzeug; es ist kein Medizinprodukt und stellt keine Diagnosen. Entscheidungen trifft immer dein MS-Team.</p></details>
 </section>
 
 <section class="aviso"><div class="reveal">Diario EM ist kein Medizinprodukt und bietet keine Diagnosen. Die Schub-Triage und die Skalen sind orientierend und ersetzen nicht die Beurteilung deines Multiple-Sklerose-Teams.</div></section>

@@ -3,8 +3,8 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Diario EM — Votre journal de sclérose en plaques, 100 % sur votre téléphone</title>
-<meta name="description" content="Application Android pour le quotidien avec la sclérose en plaques : bilan quotidien, symptômes, poussées, échelles et rapport PDF pour votre neurologue. Tout en local, sans compte et gratuit.">
+<title>Diario EM : suivi des poussées et symptômes de SEP</title>
+<meta name="description" content="Application gratuite pour le suivi de la sclérose en plaques : enregistrez poussées, symptômes, médicaments et échelles, avec un rapport PDF pour votre neurologue. Sans compte, 100 % en local.">
 <link rel="icon" type="image/png" href="../favicon.png">
 <link rel="stylesheet" href="/fuentes.css">
 <link rel="stylesheet" href="../em.css">
@@ -17,20 +17,61 @@
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Diario EM">
 <meta property="og:locale" content="fr_FR">
-<meta property="og:title" content="Diario EM — Votre journal de sclérose en plaques">
-<meta property="og:description" content="Bilan quotidien, symptômes, poussées, échelles et rapport PDF pour votre neurologue. Tout en local, sans compte et gratuit.">
+<meta property="og:title" content="Diario EM : suivi des poussées et symptômes de SEP">
+<meta property="og:description" content="Application gratuite pour le suivi de la sclérose en plaques : poussées, symptômes, médicaments et échelles, avec un rapport PDF pour votre neurologue. Sans compte, 100 % en local.">
 <meta name="twitter:card" content="summary_large_image">
 
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
-  "@type": "SoftwareApplication",
-  "name": "Diario EM",
-  "applicationCategory": "HealthApplication",
-  "operatingSystem": "Android 8+",
-  "description": "Journal d'auto-suivi pour les personnes atteintes de sclérose en plaques : bilan quotidien, symptômes, poussées, échelles (PDDS, MFIS-5), sommeil, médicaments, carte de la douleur et rapport PDF pour la consultation. Toutes les données sont stockées uniquement sur l'appareil, sans compte ni serveur.",
-  "inLanguage": ["es", "en", "fr", "de", "it", "pt"],
-  "offers": { "@type": "Offer", "price": "0", "priceCurrency": "EUR" }
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://cbgrstudios.com/#org",
+      "name": "CBGR Studios",
+      "url": "https://cbgrstudios.com/",
+      "sameAs": ["https://github.com/CBGRStudios", "https://ko-fi.com/cbgrstudios"]
+    },
+    {
+      "@type": "MobileApplication",
+      "@id": "https://diario-em.cbgrstudios.com/#app",
+      "name": "Diario EM",
+      "url": "https://diario-em.cbgrstudios.com/fr/",
+      "applicationCategory": "HealthApplication",
+      "operatingSystem": "Android 7+",
+      "softwareVersion": "1.0.0",
+      "datePublished": "2026-12-10",
+      "downloadUrl": "https://github.com/CBGRStudios/diario-em/releases/latest/download/diario-em.apk",
+      "image": "https://diario-em.cbgrstudios.com/og-diario-em.png",
+      "publisher": { "@id": "https://cbgrstudios.com/#org" },
+      "inLanguage": ["es", "en", "fr", "de", "it", "pt"],
+      "offers": { "@type": "Offer", "price": "0", "priceCurrency": "EUR" },
+      "featureList": [
+        "Enregistrement des poussées avec triage indicatif",
+        "Symptômes et échelles PDDS et MFIS-5",
+        "Rapport PDF pour le neurologue",
+        "Médicaments, rendez-vous et rappels",
+        "Carte corporelle de la douleur",
+        "100 % en local, sans compte ni serveur"
+      ],
+      "description": "Application gratuite de suivi et de gestion de la sclérose en plaques : poussées, symptômes, échelles PDDS et MFIS-5, médicaments et rapport PDF pour le neurologue. 100 % en local, sans compte."
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        { "@type": "Question", "name": "Combien coûte Diario EM ?", "acceptedAnswer": { "@type": "Answer", "text": "C'est gratuit. Toutes les fonctions sont disponibles dès le premier jour. Si l'app vous est utile, vous pouvez offrir un café sur Ko-fi, mais ce n'est pas nécessaire et cela ne débloque rien." } },
+        { "@type": "Question", "name": "Comment enregistrer une poussée ?", "acceptedAnswer": { "@type": "Answer", "text": "Ouvrez l'enregistrement des poussées et notez la date de début, les symptômes, la durée et si vous avez pris des corticoïdes. L'app conserve l'historique et un triage indicatif qui aide à distinguer une possible pseudo-poussée liée à la chaleur d'une vraie poussée. Il ne remplace pas l'évaluation de votre neurologue." } },
+        { "@type": "Question", "name": "Faut-il créer un compte ?", "acceptedAnswer": { "@type": "Answer", "text": "Non. Diario EM fonctionne sans compte ni inscription : vous pouvez l'utiliser dès l'installation." } },
+        { "@type": "Question", "name": "Fonctionne-t-elle hors ligne ?", "acceptedAnswer": { "@type": "Answer", "text": "Oui. L'app n'a pas besoin d'internet et ne demande même pas cette permission : tout fonctionne en local, sur votre propre téléphone." } },
+        { "@type": "Question", "name": "Puis-je exporter mes données en PDF pour mon neurologue ?", "acceptedAnswer": { "@type": "Answer", "text": "Oui. Elle génère un rapport PDF avec le résumé de la période (humeur, fatigue, symptômes, poussées, sommeil, observance et vos questions) que vous pouvez apporter ou envoyer à la consultation." } },
+        { "@type": "Question", "name": "Mes données sont-elles en sécurité ?", "acceptedAnswer": { "@type": "Answer", "text": "Oui. Tout est stocké uniquement sur votre appareil dans une base de données locale ; personne, pas même nous, ne voit vos informations. Vous pouvez faire une sauvegarde, la restaurer et tout effacer quand vous voulez." } },
+        { "@type": "Question", "name": "Dans quelles langues est-elle disponible ?", "acceptedAnswer": { "@type": "Answer", "text": "En six : espagnol, anglais, français, allemand, italien et portugais." } },
+        { "@type": "Question", "name": "Quelle version d'Android faut-il ?", "acceptedAnswer": { "@type": "Answer", "text": "Android 7 ou plus." } },
+        { "@type": "Question", "name": "Est-elle sur Google Play ?", "acceptedAnswer": { "@type": "Answer", "text": "Pour l'instant elle se télécharge en APK depuis GitHub, et elle sera bientôt sur F-Droid. Le code est ouvert et vous pouvez voir toutes les versions sur GitHub." } },
+        { "@type": "Question", "name": "Remplace-t-elle le médecin ?", "acceptedAnswer": { "@type": "Answer", "text": "Non. Diario EM est un outil d'auto-suivi ; ce n'est pas un dispositif médical et il ne donne pas de diagnostics. Les décisions reviennent toujours à votre équipe SEP." } }
+      ]
+    }
+  ]
 }
 </script>
 <link rel="alternate" hreflang="es" href="https://diario-em.cbgrstudios.com/">
@@ -43,12 +84,12 @@
 </head>
 <body>
 <nav class="idiomas" aria-label="Langue">
-  <a href="../index.html" hreflang="es" lang="es"><span aria-hidden="true">🇪🇸</span> ES</a>
-  <a href="../en/index.html" hreflang="en" lang="en"><span aria-hidden="true">🇬🇧</span> EN</a>
-  <a href="../de/index.html" hreflang="de" lang="de"><span aria-hidden="true">🇩🇪</span> DE</a>
-  <a href="../fr/index.html" hreflang="fr" lang="fr" aria-current="true"><span aria-hidden="true">🇫🇷</span> FR</a>
-  <a href="../pt/index.html" hreflang="pt" lang="pt"><span aria-hidden="true">🇵🇹</span> PT</a>
-  <a href="../it/index.html" hreflang="it" lang="it"><span aria-hidden="true">🇮🇹</span> IT</a>
+  <a href="/" hreflang="es" lang="es"><span aria-hidden="true">🇪🇸</span> ES</a>
+  <a href="/en/" hreflang="en" lang="en"><span aria-hidden="true">🇬🇧</span> EN</a>
+  <a href="/de/" hreflang="de" lang="de"><span aria-hidden="true">🇩🇪</span> DE</a>
+  <a href="/fr/" hreflang="fr" lang="fr" aria-current="true"><span aria-hidden="true">🇫🇷</span> FR</a>
+  <a href="/pt/" hreflang="pt" lang="pt"><span aria-hidden="true">🇵🇹</span> PT</a>
+  <a href="/it/" hreflang="it" lang="it"><span aria-hidden="true">🇮🇹</span> IT</a>
 </nav>
 
 <div class="bg-fx"><div class="orb orb-1"></div><div class="orb orb-2"></div></div>
@@ -70,8 +111,8 @@
 
 <section class="hero container">
   <div class="badge"><span class="dot"></span> 100 % sur votre téléphone · sans compte</div>
-  <h1>Votre quotidien avec la<br><span class="grad">sclérose en plaques</span></h1>
-  <p class="sub">Un journal simple pour noter comment vous allez, suivre vos symptômes, vos poussées et votre traitement, et générer un rapport clair pour votre neurologue. Tout reste sur votre téléphone.</p>
+  <h1>App de suivi et de gestion de la <span class="grad">sclérose en plaques</span></h1>
+  <p class="sub">Votre quotidien avec la SEP. Diario EM est une application Android gratuite pour enregistrer poussées, symptômes, fatigue, sommeil et médicaments de la sclérose en plaques, et générer un rapport PDF pour votre neurologue. Elle fonctionne sans compte ni connexion : vos données restent uniquement sur votre téléphone. Disponible en six langues.</p>
   <div class="cta-row" id="descargar">
     <a class="btn btn-primary" href="https://github.com/CBGRStudios/diario-em/releases/latest/download/diario-em.apk" rel="noopener">Télécharger l'APK <small>· gratuit</small></a>
     <a class="btn btn-secondary" href="https://github.com/CBGRStudios/diario-em/releases" rel="noopener"><svg viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0 0 16 8c0-4.42-3.58-8-8-8z"/></svg>Toutes les versions</a>
@@ -146,9 +187,16 @@
 <section class="faq container" id="faq">
   <h2 class="section reveal">Questions fréquentes</h2>
   <p class="section-sub"></p>
-  <details class="reveal"><summary>Combien ça coûte ?</summary><p>C'est gratuit. Si l'app vous est utile, vous pouvez offrir un café sur Ko-fi pour aider à la maintenir, mais ce n'est pas nécessaire et cela ne débloque rien : toutes les fonctions sont disponibles dès le premier jour.</p></details>
-  <details class="reveal"><summary>Mes données sont-elles en sécurité ?</summary><p>Oui. Tout est stocké uniquement sur votre appareil dans une base de données locale ; l'app ne demande même pas la permission internet pour envoyer vos données. Vous pouvez faire une sauvegarde et la restaurer vous-même, et tout effacer quand vous voulez.</p></details>
-  <details class="reveal"><summary>Remplace-t-elle le médecin ?</summary><p>Non. Diario EM est un outil d'auto-suivi pour accompagner votre quotidien et votre consultation ; ce n'est pas un dispositif médical et il ne donne pas de diagnostics. Les décisions reviennent toujours à votre équipe SEP.</p></details>
+  <details class="reveal"><summary>Combien coûte Diario EM ?</summary><p>C'est gratuit. Toutes les fonctions sont disponibles dès le premier jour. Si l'app vous est utile, vous pouvez offrir un café sur Ko-fi, mais ce n'est pas nécessaire et cela ne débloque rien.</p></details>
+  <details class="reveal"><summary>Comment enregistrer une poussée ?</summary><p>Ouvrez l'enregistrement des poussées et notez la date de début, les symptômes, la durée et si vous avez pris des corticoïdes. L'app conserve l'historique et un triage indicatif qui aide à distinguer une possible pseudo-poussée liée à la chaleur d'une vraie poussée. Il ne remplace pas l'évaluation de votre neurologue.</p></details>
+  <details class="reveal"><summary>Faut-il créer un compte ?</summary><p>Non. Diario EM fonctionne sans compte ni inscription : vous pouvez l'utiliser dès l'installation.</p></details>
+  <details class="reveal"><summary>Fonctionne-t-elle hors ligne ?</summary><p>Oui. L'app n'a pas besoin d'internet et ne demande même pas cette permission : tout fonctionne en local, sur votre propre téléphone.</p></details>
+  <details class="reveal"><summary>Puis-je exporter mes données en PDF pour mon neurologue ?</summary><p>Oui. Elle génère un rapport PDF avec le résumé de la période (humeur, fatigue, symptômes, poussées, sommeil, observance et vos questions) que vous pouvez apporter ou envoyer à la consultation.</p></details>
+  <details class="reveal"><summary>Mes données sont-elles en sécurité ?</summary><p>Oui. Tout est stocké uniquement sur votre appareil dans une base de données locale ; personne —pas même nous— ne voit vos informations. Vous pouvez faire une sauvegarde, la restaurer et tout effacer quand vous voulez.</p></details>
+  <details class="reveal"><summary>Dans quelles langues est-elle disponible ?</summary><p>En six : espagnol, anglais, français, allemand, italien et portugais.</p></details>
+  <details class="reveal"><summary>Quelle version d'Android faut-il ?</summary><p>Android 7 ou plus.</p></details>
+  <details class="reveal"><summary>Est-elle sur Google Play ?</summary><p>Pour l'instant elle se télécharge en APK depuis GitHub, et elle sera bientôt sur F-Droid. Le code est ouvert et vous pouvez voir toutes les versions sur GitHub.</p></details>
+  <details class="reveal"><summary>Remplace-t-elle le médecin ?</summary><p>Non. Diario EM est un outil d'auto-suivi ; ce n'est pas un dispositif médical et il ne donne pas de diagnostics. Les décisions reviennent toujours à votre équipe SEP.</p></details>
 </section>
 
 <section class="aviso"><div class="reveal">Diario EM n'est pas un dispositif médical et n'offre pas de diagnostics. Le triage des poussées et les échelles sont indicatifs et ne remplacent pas l'évaluation de votre équipe de sclérose en plaques.</div></section>
