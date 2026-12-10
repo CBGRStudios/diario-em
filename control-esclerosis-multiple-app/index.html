@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>App para llevar el control de la esclerosis múltiple</title>
+<meta name="description" content="Lleva el control de la esclerosis múltiple día a día: check-in, síntomas, brotes, medicación, citas y escalas PDDS y MFIS-5, con informe PDF para tu neurólogo. Gratis, sin cuenta y 100 % local.">
+<link rel="icon" type="image/png" href="/favicon.png">
+<link rel="stylesheet" href="/fuentes.css">
+
+<link rel="canonical" href="https://diario-em.cbgrstudios.com/control-esclerosis-multiple-app/">
+<link rel="alternate" hreflang="es" href="https://diario-em.cbgrstudios.com/control-esclerosis-multiple-app/">
+<link rel="alternate" hreflang="x-default" href="https://diario-em.cbgrstudios.com/control-esclerosis-multiple-app/">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://diario-em.cbgrstudios.com/control-esclerosis-multiple-app/">
+<meta property="og:title" content="App para llevar el control de la esclerosis múltiple">
+<meta property="og:description" content="Control día a día de la EM: check-in, síntomas, brotes, medicación, citas y escalas, con informe PDF. Gratis, sin cuenta y 100 % local.">
+<meta property="og:image" content="https://diario-em.cbgrstudios.com/og-diario-em.png">
+<meta property="og:site_name" content="Diario EM">
+<meta property="og:locale" content="es_ES">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "MedicalWebPage",
+      "@id": "https://diario-em.cbgrstudios.com/control-esclerosis-multiple-app/#page",
+      "url": "https://diario-em.cbgrstudios.com/control-esclerosis-multiple-app/",
+      "name": "App para llevar el control de la esclerosis múltiple",
+      "description": "Lleva el control de la esclerosis múltiple día a día: check-in, síntomas, brotes, medicación, citas y escalas PDDS y MFIS-5, con informe PDF para tu neurólogo.",
+      "inLanguage": "es",
+      "datePublished": "2026-12-10",
+      "dateModified": "2026-12-10",
+      "about": { "@type": "MedicalCondition", "name": "Esclerosis múltiple" },
+      "author": { "@type": "Organization", "name": "CBGR Studios", "url": "https://cbgrstudios.com/" },
+      "publisher": { "@type": "Organization", "name": "CBGR Studios", "url": "https://cbgrstudios.com/" }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "Inicio", "item": "https://diario-em.cbgrstudios.com/" },
+        { "@type": "ListItem", "position": 2, "name": "Control de la EM con la app", "item": "https://diario-em.cbgrstudios.com/control-esclerosis-multiple-app/" }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        { "@type": "Question", "name": "¿Qué significa llevar el control de la esclerosis múltiple con una app?", "acceptedAnswer": { "@type": "Answer", "text": "Registrar de forma constante cómo estás (ánimo, fatiga, calor), tus síntomas y brotes, la medicación y las citas, y tus escalas, para ver la evolución y llevarla a la consulta. No es un tratamiento ni sustituye a tu equipo médico." } },
+        { "@type": "Question", "name": "¿Necesito cuenta o conexión para usarla?", "acceptedAnswer": { "@type": "Answer", "text": "No. Diario EM funciona sin cuenta y sin conexión: todos los datos se guardan solo en tu móvil." } },
+        { "@type": "Question", "name": "¿Qué escalas incluye?", "acceptedAnswer": { "@type": "Answer", "text": "La PDDS, que refleja cómo afecta la EM a tu movilidad y tu día a día, y la MFIS-5, una versión breve para medir el impacto de la fatiga. Son orientativas y las rellenas tú." } },
+        { "@type": "Question", "name": "¿Es gratis?", "acceptedAnswer": { "@type": "Answer", "text": "Sí. Todas las funciones están disponibles desde el primer día, sin compras dentro de la app." } }
+      ]
+    }
+  ]
+}
+</script>
+<link rel="stylesheet" href="/em.css">
+<style>
+  .crumbs { max-width: 760px; margin: 0 auto; padding: 84px 24px 0; font-size: 13px; color: var(--muted); }
+  .crumbs a { color: var(--muted); text-decoration: none; }
+  .crumbs a:hover { color: var(--text); }
+  .article { max-width: 760px; margin: 0 auto; padding: 8px 24px 24px; }
+  .article h1 { font-size: clamp(28px, 5vw, 40px); font-weight: 800; letter-spacing: -.02em; line-height: 1.16; margin: 10px 0 10px; }
+  .article .meta { color: var(--muted); font-size: 13.5px; margin: 0 0 20px; }
+  .article .lead { font-size: 18px; color: var(--text); margin: 0 0 18px; }
+  .article h2 { font-size: clamp(21px, 3vw, 27px); font-weight: 800; letter-spacing: -.01em; margin: 38px 0 12px; }
+  .article h3 { font-size: 18px; font-weight: 700; margin: 22px 0 8px; }
+  .article p { color: var(--muted); margin: 0 0 14px; }
+  .article strong { color: var(--text); }
+  .article ul { color: var(--muted); margin: 0 0 16px; padding-left: 22px; }
+  .article li { margin: 7px 0; }
+  .article a { color: var(--primary); }
+  .cta-inline { display: flex; gap: 12px; flex-wrap: wrap; margin: 24px 0 8px; }
+  .cmp { width: 100%; border-collapse: collapse; margin: 16px 0; font-size: 14.5px; }
+  .cmp th, .cmp td { border: 1px solid var(--outline); padding: 10px 12px; text-align: left; color: var(--muted); vertical-align: top; }
+  .cmp th { color: var(--text); background: var(--surface); }
+  .cmp td:first-child { color: var(--text); }
+  .table-wrap { overflow-x: auto; }
+  .article .faq { padding: 0; margin: 8px 0 0; }
+</style>
+</head>
+<body>
+
+<div class="bg-fx"><div class="orb orb-1"></div><div class="orb orb-2"></div></div>
+
+<header>
+  <div class="container">
+    <div class="logo">
+      <a href="/" style="display:flex;align-items:center;gap:11px;text-decoration:none;color:inherit">
+        <img src="/logo.png" alt="Diario EM" class="logo-img">
+        <span>Diario <em>EM</em></span>
+      </a>
+    </div>
+    <nav>
+      <a href="/#que-hace">Qué hace</a>
+      <a href="/#privacidad">Privacidad</a>
+      <a href="/#faq">FAQ</a>
+      <a href="/#descargar" class="nav-cta">Descargar</a>
+    </nav>
+  </div>
+</header>
+
+<nav class="crumbs" aria-label="Migas de pan">
+  <a href="/">Inicio</a> › Control de la EM con la app
+</nav>
+
+<main class="article">
+  <h1>App para llevar el control de la esclerosis múltiple</h1>
+  <p class="meta">Por CBGR Studios · Actualizado el 10 de diciembre de 2026</p>
+
+  <p class="lead">Llevar el control de la esclerosis múltiple (EM) es registrar de forma constante cómo estás, lo que cambia y lo que tomas, para ver la evolución y aprovechar mejor la consulta. <strong>Diario EM</strong> reúne ese seguimiento en una sola app: check-in diario, síntomas, brotes, medicación, citas y escalas, con un informe PDF para tu neurólogo. Es gratis, sin cuenta y <strong>100 % local</strong>.</p>
+
+  <h2>Qué puedes controlar día a día</h2>
+  <ul>
+    <li><strong>Check-in diario</strong> en dos toques: ánimo, fatiga y calor, con una racha para no perder el hábito.</li>
+    <li><strong>Síntomas y brotes</strong>: registro por zonas y un <a href="/registro-brotes-esclerosis-multiple/">triaje orientativo de brotes</a>.</li>
+    <li><strong>Medicación y citas</strong>: recordatorio del tratamiento, rotación del sitio de inyección y aviso el día antes de cada cita.</li>
+    <li><strong>Escalas</strong>: PDDS y fatiga MFIS-5 para poner números a cómo te afecta la EM.</li>
+    <li><strong>Mapa del dolor</strong>: marca en una silueta dónde te duele y con qué intensidad.</li>
+    <li><strong>Informe PDF</strong> con el resumen del periodo para llevar o enviar a la consulta.</li>
+  </ul>
+
+  <h2>Las escalas, explicadas</h2>
+  <p>La <strong>PDDS</strong> (Patient Determined Disease Steps) es una escala que rellenas tú y refleja cómo afecta la EM a tu movilidad y a tu día a día. La <strong>MFIS-5</strong> es una versión breve de la escala de impacto de la fatiga, para medir cuánto te limita el cansancio. En la app son orientativas: ponen números a tu evolución, pero no diagnostican.</p>
+
+  <h2>En qué se diferencia Diario EM</h2>
+  <p>Muchas apps de EM piden cuenta, guardan tus datos en la nube o están ligadas a un laboratorio. Diario EM parte de otra idea: tus datos son tuyos y no salen del móvil.</p>
+  <div class="table-wrap">
+  <table class="cmp">
+    <thead><tr><th>&nbsp;</th><th>Diario EM</th><th>Muchas apps de EM</th></tr></thead>
+    <tbody>
+      <tr><td>Precio</td><td>Gratis, sin compras</td><td>A veces de pago o con funciones premium</td></tr>
+      <tr><td>Cuenta</td><td>No hace falta</td><td>A menudo obligatoria</td></tr>
+      <tr><td>Dónde se guardan los datos</td><td>Solo en tu móvil</td><td>Con frecuencia en la nube del proveedor</td></tr>
+      <tr><td>Laboratorio detrás</td><td>No</td><td>A menudo sí</td></tr>
+      <tr><td>Informe PDF para el neurólogo</td><td>Sí</td><td>Variable</td></tr>
+      <tr><td>Idiomas</td><td>6</td><td>Variable</td></tr>
+      <tr><td>Código abierto</td><td>Sí (GPL-3.0)</td><td>Casi nunca</td></tr>
+    </tbody>
+  </table>
+  </div>
+  <p>La comparación describe a Diario EM; «muchas apps de EM» es una generalización del sector, no una afirmación sobre una app concreta.</p>
+
+  <div class="cta-inline">
+    <a class="btn btn-primary" href="https://github.com/CBGRStudios/diario-em/releases/latest/download/diario-em.apk" rel="noopener">Descargar APK <small>· gratis</small></a>
+    <a class="btn btn-secondary" href="/registro-brotes-esclerosis-multiple/">Cómo registrar un brote</a>
+  </div>
+
+  <h2>Preguntas frecuentes</h2>
+  <section class="faq">
+    <details class="reveal"><summary>¿Qué significa llevar el control de la EM con una app?</summary><p>Registrar de forma constante cómo estás (ánimo, fatiga, calor), tus síntomas y brotes, la medicación y las citas, y tus escalas, para ver la evolución y llevarla a la consulta. No es un tratamiento ni sustituye a tu equipo médico.</p></details>
+    <details class="reveal"><summary>¿Necesito cuenta o conexión para usarla?</summary><p>No. Diario EM funciona sin cuenta y sin conexión: todos los datos se guardan solo en tu móvil.</p></details>
+    <details class="reveal"><summary>¿Qué escalas incluye?</summary><p>La PDDS, que refleja cómo afecta la EM a tu movilidad y tu día a día, y la MFIS-5, una versión breve para medir el impacto de la fatiga. Son orientativas y las rellenas tú.</p></details>
+    <details class="reveal"><summary>¿Es gratis?</summary><p>Sí. Todas las funciones están disponibles desde el primer día, sin compras dentro de la app.</p></details>
+  </section>
+</main>
+
+<section class="aviso"><div class="reveal">Esta página es información general, no asesoramiento médico, y Diario EM no es un dispositivo médico ni ofrece diagnósticos. Las escalas y el triaje de brotes son orientativos y no sustituyen la valoración de tu equipo de esclerosis múltiple.</div></section>
+
+<footer>
+  <div class="container">
+    <p>© 2026 <a href="https://cbgrstudios.com">CBGR Studios</a> · Diario EM · <a href="https://legal.cbgrstudios.com/diario-em/privacidad.html" rel="noopener">Privacidad</a> · <a href="https://ko-fi.com/cbgrstudios" rel="noopener">Invitar a un café</a></p>
+  </div>
+</footer>
+
+<script>
+  const io = new IntersectionObserver((es) => { es.forEach(e => { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } }); }, { threshold: 0.12 });
+  document.querySelectorAll('.reveal').forEach(el => io.observe(el));
+</script>
+</body>
+</html>
