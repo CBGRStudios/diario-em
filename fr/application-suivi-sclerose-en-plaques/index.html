@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Application de suivi de la sclérose en plaques</title>
+<meta name="description" content="Suivez la sclérose en plaques au quotidien : check-in, symptômes, poussées, médicaments, rendez-vous et échelles PDDS et MFIS-5, avec un rapport PDF pour votre neurologue. Gratuit, sans compte et 100 % local.">
+<link rel="icon" type="image/png" href="/favicon.png">
+<link rel="stylesheet" href="/fuentes.css">
+
+<link rel="canonical" href="https://diario-em.cbgrstudios.com/fr/application-suivi-sclerose-en-plaques/">
+<link rel="alternate" hreflang="es" href="https://diario-em.cbgrstudios.com/control-esclerosis-multiple-app/">
+<link rel="alternate" hreflang="en" href="https://diario-em.cbgrstudios.com/en/multiple-sclerosis-tracker-app/">
+<link rel="alternate" hreflang="de" href="https://diario-em.cbgrstudios.com/de/multiple-sklerose-tracker-app/">
+<link rel="alternate" hreflang="fr" href="https://diario-em.cbgrstudios.com/fr/application-suivi-sclerose-en-plaques/">
+<link rel="alternate" hreflang="it" href="https://diario-em.cbgrstudios.com/it/app-monitoraggio-sclerosi-multipla/">
+<link rel="alternate" hreflang="pt" href="https://diario-em.cbgrstudios.com/pt/app-controlo-esclerose-multipla/">
+<link rel="alternate" hreflang="x-default" href="https://diario-em.cbgrstudios.com/control-esclerosis-multiple-app/">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://diario-em.cbgrstudios.com/fr/application-suivi-sclerose-en-plaques/">
+<meta property="og:title" content="Application de suivi de la sclérose en plaques">
+<meta property="og:description" content="Suivi quotidien de la SEP : check-in, symptômes, poussées, médicaments, rendez-vous et échelles, avec rapport PDF. Gratuit, sans compte et 100 % local.">
+<meta property="og:image" content="https://diario-em.cbgrstudios.com/og-diario-em.png">
+<meta property="og:site_name" content="Diario EM">
+<meta property="og:locale" content="fr_FR">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "MedicalWebPage",
+      "@id": "https://diario-em.cbgrstudios.com/fr/application-suivi-sclerose-en-plaques/#page",
+      "url": "https://diario-em.cbgrstudios.com/fr/application-suivi-sclerose-en-plaques/",
+      "name": "Application pour suivre et gérer la sclérose en plaques",
+      "description": "Suivez la sclérose en plaques au quotidien : check-in, symptômes, poussées, médicaments, rendez-vous et échelles PDDS et MFIS-5, avec un rapport PDF pour votre neurologue.",
+      "inLanguage": "fr",
+      "datePublished": "2026-12-10",
+      "dateModified": "2026-12-10",
+      "about": { "@type": "MedicalCondition", "name": "Sclérose en plaques" },
+      "author": { "@type": "Organization", "name": "CBGR Studios", "url": "https://cbgrstudios.com/" },
+      "publisher": { "@type": "Organization", "name": "CBGR Studios", "url": "https://cbgrstudios.com/" }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "Accueil", "item": "https://diario-em.cbgrstudios.com/fr/" },
+        { "@type": "ListItem", "position": 2, "name": "Suivre et gérer la SEP", "item": "https://diario-em.cbgrstudios.com/fr/application-suivi-sclerose-en-plaques/" }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        { "@type": "Question", "name": "Que signifie suivre la SEP avec une application ?", "acceptedAnswer": { "@type": "Answer", "text": "Enregistrer régulièrement comment vous allez (humeur, fatigue, chaleur), vos symptômes et poussées, les médicaments et les rendez-vous, et vos échelles, pour voir l'évolution et l'apporter en consultation. Ce n'est pas un traitement et cela ne remplace pas votre équipe médicale." } },
+        { "@type": "Question", "name": "Faut-il un compte ou une connexion pour l'utiliser ?", "acceptedAnswer": { "@type": "Answer", "text": "Non. Diario EM fonctionne sans compte et sans connexion : toutes les données sont stockées uniquement sur votre téléphone." } },
+        { "@type": "Question", "name": "Quelles échelles sont incluses ?", "acceptedAnswer": { "@type": "Answer", "text": "La PDDS, qui reflète l'impact de la SEP sur votre mobilité et votre quotidien, et la MFIS-5, une version courte pour mesurer l'impact de la fatigue. Elles sont indicatives et vous les remplissez vous-même." } },
+        { "@type": "Question", "name": "Est-ce gratuit ?", "acceptedAnswer": { "@type": "Answer", "text": "Oui. Toutes les fonctions sont disponibles dès le premier jour, sans achats dans l'application." } }
+      ]
+    }
+  ]
+}
+</script>
+<link rel="stylesheet" href="/em.css">
+<style>
+  .crumbs { max-width: 760px; margin: 0 auto; padding: 84px 24px 0; font-size: 13px; color: var(--muted); }
+  .crumbs a { color: var(--muted); text-decoration: none; }
+  .crumbs a:hover { color: var(--text); }
+  .article { max-width: 760px; margin: 0 auto; padding: 8px 24px 24px; }
+  .article h1 { font-size: clamp(28px, 5vw, 40px); font-weight: 800; letter-spacing: -.02em; line-height: 1.16; margin: 10px 0 10px; }
+  .article .meta { color: var(--muted); font-size: 13.5px; margin: 0 0 20px; }
+  .article .lead { font-size: 18px; color: var(--text); margin: 0 0 18px; }
+  .article h2 { font-size: clamp(21px, 3vw, 27px); font-weight: 800; letter-spacing: -.01em; margin: 38px 0 12px; }
+  .article p { color: var(--muted); margin: 0 0 14px; }
+  .article strong { color: var(--text); }
+  .article ul { color: var(--muted); margin: 0 0 16px; padding-left: 22px; }
+  .article li { margin: 7px 0; }
+  .article a { color: var(--primary); }
+  .cta-inline { display: flex; gap: 12px; flex-wrap: wrap; margin: 24px 0 8px; }
+  .cmp { width: 100%; border-collapse: collapse; margin: 16px 0; font-size: 14.5px; }
+  .cmp th, .cmp td { border: 1px solid var(--outline); padding: 10px 12px; text-align: left; color: var(--muted); vertical-align: top; }
+  .cmp th { color: var(--text); background: var(--surface); }
+  .cmp td:first-child { color: var(--text); }
+  .table-wrap { overflow-x: auto; }
+  .article .faq { padding: 0; margin: 8px 0 0; }
+</style>
+</head>
+<body>
+
+<div class="bg-fx"><div class="orb orb-1"></div><div class="orb orb-2"></div></div>
+
+<header>
+  <div class="container">
+    <div class="logo">
+      <a href="/fr/" style="display:flex;align-items:center;gap:11px;text-decoration:none;color:inherit">
+        <img src="/logo.png" alt="Diario EM" class="logo-img">
+        <span>Diario <em>EM</em></span>
+      </a>
+    </div>
+    <nav>
+      <a href="/fr/#que-hace">Fonctions</a>
+      <a href="/fr/#privacidad">Confidentialité</a>
+      <a href="/fr/#faq">FAQ</a>
+      <a href="/fr/#descargar" class="nav-cta">Télécharger</a>
+    </nav>
+  </div>
+</header>
+
+<nav class="crumbs" aria-label="Fil d'Ariane">
+  <a href="/fr/">Accueil</a> › Suivre et gérer la SEP
+</nav>
+
+<main class="article">
+  <h1>Application pour suivre et gérer la sclérose en plaques</h1>
+  <p class="meta">Par CBGR Studios · Mis à jour le 10 décembre 2026</p>
+
+  <p class="lead">Suivre la sclérose en plaques (SEP), c'est enregistrer régulièrement comment vous allez, ce qui change et ce que vous prenez, pour voir l'évolution et mieux profiter de la consultation. <strong>Diario EM</strong> réunit ce suivi dans une seule app : check-in quotidien, symptômes, poussées, médicaments, rendez-vous et échelles, avec un rapport PDF pour votre neurologue. C'est gratuit, sans compte et <strong>100 % local</strong>.</p>
+
+  <h2>Ce que vous pouvez suivre au quotidien</h2>
+  <ul>
+    <li><strong>Check-in quotidien</strong> en deux touches : humeur, fatigue et chaleur, avec une série pour garder l'habitude.</li>
+    <li><strong>Symptômes et poussées</strong> : enregistrement par zones et un <a href="/fr/enregistrer-une-poussee-sep/">tri d'orientation des poussées</a>.</li>
+    <li><strong>Médicaments et rendez-vous</strong> : rappel du traitement, rotation du site d'injection et alerte la veille de chaque rendez-vous.</li>
+    <li><strong>Échelles</strong> : PDDS et fatigue MFIS-5 pour mettre des chiffres sur l'impact de la SEP.</li>
+    <li><strong>Carte de la douleur</strong> : marquez sur une silhouette où vous avez mal et avec quelle intensité.</li>
+    <li><strong>Rapport PDF</strong> avec le résumé de la période, à apporter ou envoyer en consultation.</li>
+  </ul>
+
+  <h2>Les échelles, expliquées</h2>
+  <p>La <strong>PDDS</strong> (Patient Determined Disease Steps) est une échelle que vous remplissez vous-même et qui reflète l'impact de la SEP sur votre mobilité et votre quotidien. La <strong>MFIS-5</strong> est une version courte de l'échelle d'impact de la fatigue, pour mesurer à quel point la fatigue vous limite. Dans l'app, elles sont indicatives : elles mettent des chiffres sur votre évolution, mais ne posent pas de diagnostic.</p>
+
+  <h2>En quoi Diario EM est différente</h2>
+  <p>Beaucoup d'applications de SEP demandent un compte, stockent vos données dans le cloud ou sont liées à un laboratoire. Diario EM part d'une autre idée : vos données vous appartiennent et ne quittent pas le téléphone.</p>
+  <div class="table-wrap">
+  <table class="cmp">
+    <thead><tr><th>&nbsp;</th><th>Diario EM</th><th>Beaucoup d'applications de SEP</th></tr></thead>
+    <tbody>
+      <tr><td>Prix</td><td>Gratuit, sans achats</td><td>Parfois payant ou avec des fonctions premium</td></tr>
+      <tr><td>Compte</td><td>Pas nécessaire</td><td>Souvent obligatoire</td></tr>
+      <tr><td>Où sont stockées les données</td><td>Uniquement sur votre téléphone</td><td>Souvent dans le cloud du fournisseur</td></tr>
+      <tr><td>Laboratoire derrière</td><td>Non</td><td>Souvent oui</td></tr>
+      <tr><td>Rapport PDF pour le neurologue</td><td>Oui</td><td>Variable</td></tr>
+      <tr><td>Langues</td><td>6</td><td>Variable</td></tr>
+      <tr><td>Code ouvert</td><td>Oui (GPL-3.0)</td><td>Presque jamais</td></tr>
+    </tbody>
+  </table>
+  </div>
+  <p>La comparaison décrit Diario EM ; « beaucoup d'applications de SEP » est une généralisation du secteur, pas une affirmation sur une application précise.</p>
+
+  <div class="cta-inline">
+    <a class="btn btn-primary" href="https://github.com/CBGRStudios/diario-em/releases/latest/download/diario-em.apk" rel="noopener">Télécharger l'APK <small>· gratuit</small></a>
+    <a class="btn btn-secondary" href="/fr/enregistrer-une-poussee-sep/">Comment enregistrer une poussée</a>
+  </div>
+
+  <h2>Questions fréquentes</h2>
+  <section class="faq">
+    <details class="reveal"><summary>Que signifie suivre la SEP avec une application ?</summary><p>Enregistrer régulièrement comment vous allez (humeur, fatigue, chaleur), vos symptômes et poussées, les médicaments et les rendez-vous, et vos échelles, pour voir l'évolution et l'apporter en consultation. Ce n'est pas un traitement et cela ne remplace pas votre équipe médicale.</p></details>
+    <details class="reveal"><summary>Faut-il un compte ou une connexion pour l'utiliser ?</summary><p>Non. Diario EM fonctionne sans compte et sans connexion : toutes les données sont stockées uniquement sur votre téléphone.</p></details>
+    <details class="reveal"><summary>Quelles échelles sont incluses ?</summary><p>La PDDS, qui reflète l'impact de la SEP sur votre mobilité et votre quotidien, et la MFIS-5, une version courte pour mesurer l'impact de la fatigue. Elles sont indicatives et vous les remplissez vous-même.</p></details>
+    <details class="reveal"><summary>Est-ce gratuit ?</summary><p>Oui. Toutes les fonctions sont disponibles dès le premier jour, sans achats dans l'application.</p></details>
+  </section>
+</main>
+
+<section class="aviso"><div class="reveal">Cette page est une information générale, pas un avis médical, et Diario EM n'est pas un dispositif médical et ne pose pas de diagnostic. Les échelles et le tri des poussées sont indicatifs et ne remplacent pas l'évaluation de votre équipe de sclérose en plaques.</div></section>
+
+<footer>
+  <div class="container">
+    <p>© 2026 <a href="https://cbgrstudios.com">CBGR Studios</a> · Diario EM · <a href="https://legal.cbgrstudios.com/diario-em/privacidad.html" rel="noopener">Confidentialité</a> · <a href="https://ko-fi.com/cbgrstudios" rel="noopener">Offrir un café</a></p>
+  </div>
+</footer>
+
+<script>
+  const io = new IntersectionObserver((es) => { es.forEach(e => { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } }); }, { threshold: 0.12 });
+  document.querySelectorAll('.reveal').forEach(el => io.observe(el));
+</script>
+</body>
+</html>
