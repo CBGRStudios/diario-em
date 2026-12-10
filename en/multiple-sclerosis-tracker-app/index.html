@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>App to track and manage multiple sclerosis</title>
+<meta name="description" content="Track multiple sclerosis day to day: check-in, symptoms, relapses, medication, appointments and PDDS and MFIS-5 scales, with a PDF report for your neurologist. Free, no account and 100% on-device.">
+<link rel="icon" type="image/png" href="/favicon.png">
+<link rel="stylesheet" href="/fuentes.css">
+
+<link rel="canonical" href="https://diario-em.cbgrstudios.com/en/multiple-sclerosis-tracker-app/">
+<link rel="alternate" hreflang="es" href="https://diario-em.cbgrstudios.com/control-esclerosis-multiple-app/">
+<link rel="alternate" hreflang="en" href="https://diario-em.cbgrstudios.com/en/multiple-sclerosis-tracker-app/">
+<link rel="alternate" hreflang="x-default" href="https://diario-em.cbgrstudios.com/control-esclerosis-multiple-app/">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://diario-em.cbgrstudios.com/en/multiple-sclerosis-tracker-app/">
+<meta property="og:title" content="App to track and manage multiple sclerosis">
+<meta property="og:description" content="Track MS day to day: check-in, symptoms, relapses, medication, appointments and scales, with a PDF report. Free, no account and 100% on-device.">
+<meta property="og:image" content="https://diario-em.cbgrstudios.com/og-diario-em.png">
+<meta property="og:site_name" content="Diario EM">
+<meta property="og:locale" content="en_GB">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "MedicalWebPage",
+      "@id": "https://diario-em.cbgrstudios.com/en/multiple-sclerosis-tracker-app/#page",
+      "url": "https://diario-em.cbgrstudios.com/en/multiple-sclerosis-tracker-app/",
+      "name": "App to track and manage multiple sclerosis",
+      "description": "Track multiple sclerosis day to day: check-in, symptoms, relapses, medication, appointments and PDDS and MFIS-5 scales, with a PDF report for your neurologist.",
+      "inLanguage": "en",
+      "datePublished": "2026-12-10",
+      "dateModified": "2026-12-10",
+      "about": { "@type": "MedicalCondition", "name": "Multiple sclerosis" },
+      "author": { "@type": "Organization", "name": "CBGR Studios", "url": "https://cbgrstudios.com/" },
+      "publisher": { "@type": "Organization", "name": "CBGR Studios", "url": "https://cbgrstudios.com/" }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://diario-em.cbgrstudios.com/en/" },
+        { "@type": "ListItem", "position": 2, "name": "Tracking MS with the app", "item": "https://diario-em.cbgrstudios.com/en/multiple-sclerosis-tracker-app/" }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        { "@type": "Question", "name": "What does tracking multiple sclerosis with an app mean?", "acceptedAnswer": { "@type": "Answer", "text": "Consistently recording how you are (mood, fatigue, heat), your symptoms and relapses, your medication and appointments, and your scales, so you can see the trend and bring it to your appointment. It is not a treatment and does not replace your medical team." } },
+        { "@type": "Question", "name": "Do I need an account or a connection to use it?", "acceptedAnswer": { "@type": "Answer", "text": "No. Diario EM works with no account and no connection: all data is stored only on your phone." } },
+        { "@type": "Question", "name": "Which scales does it include?", "acceptedAnswer": { "@type": "Answer", "text": "The PDDS, which reflects how MS affects your mobility and day-to-day life, and the MFIS-5, a short version to measure the impact of fatigue. They are indicative and you fill them in yourself." } },
+        { "@type": "Question", "name": "Is it free?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. Every feature is available from day one, with no in-app purchases." } }
+      ]
+    }
+  ]
+}
+</script>
+<link rel="stylesheet" href="/em.css">
+<style>
+  .crumbs { max-width: 760px; margin: 0 auto; padding: 84px 24px 0; font-size: 13px; color: var(--muted); }
+  .crumbs a { color: var(--muted); text-decoration: none; }
+  .crumbs a:hover { color: var(--text); }
+  .article { max-width: 760px; margin: 0 auto; padding: 8px 24px 24px; }
+  .article h1 { font-size: clamp(28px, 5vw, 40px); font-weight: 800; letter-spacing: -.02em; line-height: 1.16; margin: 10px 0 10px; }
+  .article .meta { color: var(--muted); font-size: 13.5px; margin: 0 0 20px; }
+  .article .lead { font-size: 18px; color: var(--text); margin: 0 0 18px; }
+  .article h2 { font-size: clamp(21px, 3vw, 27px); font-weight: 800; letter-spacing: -.01em; margin: 38px 0 12px; }
+  .article h3 { font-size: 18px; font-weight: 700; margin: 22px 0 8px; }
+  .article p { color: var(--muted); margin: 0 0 14px; }
+  .article strong { color: var(--text); }
+  .article ul { color: var(--muted); margin: 0 0 16px; padding-left: 22px; }
+  .article li { margin: 7px 0; }
+  .article a { color: var(--primary); }
+  .cta-inline { display: flex; gap: 12px; flex-wrap: wrap; margin: 24px 0 8px; }
+  .cmp { width: 100%; border-collapse: collapse; margin: 16px 0; font-size: 14.5px; }
+  .cmp th, .cmp td { border: 1px solid var(--outline); padding: 10px 12px; text-align: left; color: var(--muted); vertical-align: top; }
+  .cmp th { color: var(--text); background: var(--surface); }
+  .cmp td:first-child { color: var(--text); }
+  .table-wrap { overflow-x: auto; }
+  .article .faq { padding: 0; margin: 8px 0 0; }
+</style>
+</head>
+<body>
+
+<div class="bg-fx"><div class="orb orb-1"></div><div class="orb orb-2"></div></div>
+
+<header>
+  <div class="container">
+    <div class="logo">
+      <a href="/en/" style="display:flex;align-items:center;gap:11px;text-decoration:none;color:inherit">
+        <img src="/logo.png" alt="Diario EM" class="logo-img">
+        <span>Diario <em>EM</em></span>
+      </a>
+    </div>
+    <nav>
+      <a href="/en/#que-hace">What it does</a>
+      <a href="/en/#privacidad">Privacy</a>
+      <a href="/en/#faq">FAQ</a>
+      <a href="/en/#descargar" class="nav-cta">Download</a>
+    </nav>
+  </div>
+</header>
+
+<nav class="crumbs" aria-label="Breadcrumb">
+  <a href="/en/">Home</a> › Tracking MS with the app
+</nav>
+
+<main class="article">
+  <h1>App to track and manage multiple sclerosis</h1>
+  <p class="meta">By CBGR Studios · Updated 10 December 2026</p>
+
+  <p class="lead">Tracking multiple sclerosis (MS) means consistently recording how you are, what changes and what you take, so you can see the trend and make the most of each appointment. <strong>Diario EM</strong> brings that tracking together in a single app: daily check-in, symptoms, relapses, medication, appointments and scales, with a PDF report for your neurologist. It's free, with no account and <strong>100% on-device</strong>.</p>
+
+  <h2>What you can track day to day</h2>
+  <ul>
+    <li><strong>Daily check-in</strong> in two taps: mood, fatigue and heat, with a streak to keep the habit.</li>
+    <li><strong>Symptoms and relapses</strong>: logging by body area and a <a href="/en/how-to-log-an-ms-relapse/">guidance relapse triage</a>.</li>
+    <li><strong>Medication and appointments</strong>: treatment reminder, injection-site rotation and an alert the day before each appointment.</li>
+    <li><strong>Scales</strong>: PDDS and MFIS-5 fatigue to put numbers on how MS affects you.</li>
+    <li><strong>Pain map</strong>: mark on a body outline where it hurts and how intensely.</li>
+    <li><strong>PDF report</strong> with the period summary to take or send to your appointment.</li>
+  </ul>
+
+  <h2>The scales, explained</h2>
+  <p>The <strong>PDDS</strong> (Patient Determined Disease Steps) is a scale you fill in yourself that reflects how MS affects your mobility and your day-to-day life. The <strong>MFIS-5</strong> is a short version of the fatigue impact scale, to measure how much tiredness limits you. In the app they are indicative: they put numbers on your trend, but they don't diagnose.</p>
+
+  <h2>How Diario EM is different</h2>
+  <p>Many MS apps ask for an account, store your data in the cloud or are tied to a pharmaceutical company. Diario EM starts from a different idea: your data is yours and never leaves your phone.</p>
+  <div class="table-wrap">
+  <table class="cmp">
+    <thead><tr><th>&nbsp;</th><th>Diario EM</th><th>Many MS apps</th></tr></thead>
+    <tbody>
+      <tr><td>Price</td><td>Free, no purchases</td><td>Sometimes paid or with premium features</td></tr>
+      <tr><td>Account</td><td>Not needed</td><td>Often required</td></tr>
+      <tr><td>Where data is stored</td><td>Only on your phone</td><td>Frequently in the provider's cloud</td></tr>
+      <tr><td>Pharmaceutical company behind it</td><td>No</td><td>Often yes</td></tr>
+      <tr><td>PDF report for the neurologist</td><td>Yes</td><td>Varies</td></tr>
+      <tr><td>Languages</td><td>6</td><td>Varies</td></tr>
+      <tr><td>Open source</td><td>Yes (GPL-3.0)</td><td>Almost never</td></tr>
+    </tbody>
+  </table>
+  </div>
+  <p>The comparison describes Diario EM; "many MS apps" is a generalisation about the sector, not a statement about any specific app.</p>
+
+  <div class="cta-inline">
+    <a class="btn btn-primary" href="https://github.com/CBGRStudios/diario-em/releases/latest/download/diario-em.apk" rel="noopener">Download APK <small>· free</small></a>
+    <a class="btn btn-secondary" href="/en/how-to-log-an-ms-relapse/">How to log a relapse</a>
+  </div>
+
+  <h2>Frequently asked questions</h2>
+  <section class="faq">
+    <details class="reveal"><summary>What does tracking multiple sclerosis with an app mean?</summary><p>Consistently recording how you are (mood, fatigue, heat), your symptoms and relapses, your medication and appointments, and your scales, so you can see the trend and bring it to your appointment. It is not a treatment and does not replace your medical team.</p></details>
+    <details class="reveal"><summary>Do I need an account or a connection to use it?</summary><p>No. Diario EM works with no account and no connection: all data is stored only on your phone.</p></details>
+    <details class="reveal"><summary>Which scales does it include?</summary><p>The PDDS, which reflects how MS affects your mobility and day-to-day life, and the MFIS-5, a short version to measure the impact of fatigue. They are indicative and you fill them in yourself.</p></details>
+    <details class="reveal"><summary>Is it free?</summary><p>Yes. Every feature is available from day one, with no in-app purchases.</p></details>
+  </section>
+</main>
+
+<section class="aviso"><div class="reveal">This page is general information, not medical advice, and Diario EM is not a medical device and does not provide diagnoses. The scales and relapse triage are indicative and do not replace the assessment of your multiple sclerosis team.</div></section>
+
+<footer>
+  <div class="container">
+    <p>© 2026 <a href="https://cbgrstudios.com">CBGR Studios</a> · Diario EM · <a href="https://legal.cbgrstudios.com/diario-em/privacidad.html" rel="noopener">Privacy</a> · <a href="https://ko-fi.com/cbgrstudios" rel="noopener">Buy a coffee</a></p>
+  </div>
+</footer>
+
+<script>
+  const io = new IntersectionObserver((es) => { es.forEach(e => { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } }); }, { threshold: 0.12 });
+  document.querySelectorAll('.reveal').forEach(el => io.observe(el));
+</script>
+</body>
+</html>
