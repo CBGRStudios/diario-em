@@ -103,7 +103,7 @@
   .pasos { text-align: left; max-width: 640px; margin: 0 auto 22px; padding: 0; list-style: none; counter-reset: paso; }
   .pasos li { position: relative; color: var(--text); padding: 0 0 18px 48px; counter-increment: paso; }
   .pasos li:last-child { padding-bottom: 0; }
-  .pasos li::before { counter-increment: paso; content: counter(paso); position: absolute; left: 0; top: -2px; width: 32px; height: 32px; border-radius: 50%; background: var(--primary); color: #04211f; font-weight: 800; display: flex; align-items: center; justify-content: center; }
+  .pasos li::before { content: counter(paso); position: absolute; left: 0; top: -2px; width: 32px; height: 32px; border-radius: 50%; background: var(--primary); color: #04211f; font-weight: 800; display: flex; align-items: center; justify-content: center; }
   .pasos code { background: rgba(255,255,255,.08); border: 1px solid var(--outline); border-radius: 6px; padding: 2px 7px; font-size: .9em; word-break: break-all; }
   .pasos a, .privacy-box a { color: var(--primary); }
 
